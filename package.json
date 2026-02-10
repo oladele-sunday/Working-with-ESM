@@ -1,9 +1,9 @@
 {
   "name": "git",
   "version": "1.0.0",
-  "description": "",
+  "description": "working github and esm",
   "main": "index.js",
-  "type": "commonjs",
+  "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
